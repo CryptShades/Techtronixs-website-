@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Techtronix Solutions — Sitemap Index
+  Submit this file to Google Search Console.
+  It references two separate sitemaps for pages and blog.
+-->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <sitemap>
+    <loc>https://techtronixsolutions.com/sitemap-pages.xml</loc>
+    <lastmod>2026-04-09</lastmod>
+  </sitemap>
+
+  <sitemap>
+    <loc>https://techtronixsolutions.com/sitemap-blog.xml</loc>
+    <lastmod>2026-04-09</lastmod>
+  </sitemap>
+
+</sitemapindex>
